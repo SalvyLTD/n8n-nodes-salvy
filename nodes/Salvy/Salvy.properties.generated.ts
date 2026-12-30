@@ -7011,32 +7011,40 @@ export const properties: INodeProperties[] = [
 				displayName: 'Color',
 				name: 'color',
 				description:
-					'Group color. Defaults to cyan when omitted. Values: `cyan`, `red`, `purple`, `lime`, `yellow`, `pink`.',
+					'Group color. Defaults to cyan when omitted. Values: `cyan`, `coral`, `periwinkle`, `olive`, `tangerine`, `orchid`, `sky`, `jade`.',
 				type: 'options',
 				options: [
+					{
+						name: 'Coral',
+						value: 'coral',
+					},
 					{
 						name: 'Cyan',
 						value: 'cyan',
 					},
 					{
-						name: 'Lime',
-						value: 'lime',
+						name: 'Jade',
+						value: 'jade',
 					},
 					{
-						name: 'Pink',
-						value: 'pink',
+						name: 'Olive',
+						value: 'olive',
 					},
 					{
-						name: 'Purple',
-						value: 'purple',
+						name: 'Orchid',
+						value: 'orchid',
 					},
 					{
-						name: 'Red',
-						value: 'red',
+						name: 'Periwinkle',
+						value: 'periwinkle',
 					},
 					{
-						name: 'Yellow',
-						value: 'yellow',
+						name: 'Sky',
+						value: 'sky',
+					},
+					{
+						name: 'Tangerine',
+						value: 'tangerine',
 					},
 				],
 				default: 'cyan',
@@ -7110,32 +7118,41 @@ export const properties: INodeProperties[] = [
 			{
 				displayName: 'Color',
 				name: 'color',
-				description: 'Group color. Values: `cyan`, `red`, `purple`, `lime`, `yellow`, `pink`.',
+				description:
+					'Group color. Values: `cyan`, `coral`, `periwinkle`, `olive`, `tangerine`, `orchid`, `sky`, `jade`.',
 				type: 'options',
 				options: [
+					{
+						name: 'Coral',
+						value: 'coral',
+					},
 					{
 						name: 'Cyan',
 						value: 'cyan',
 					},
 					{
-						name: 'Lime',
-						value: 'lime',
+						name: 'Jade',
+						value: 'jade',
 					},
 					{
-						name: 'Pink',
-						value: 'pink',
+						name: 'Olive',
+						value: 'olive',
 					},
 					{
-						name: 'Purple',
-						value: 'purple',
+						name: 'Orchid',
+						value: 'orchid',
 					},
 					{
-						name: 'Red',
-						value: 'red',
+						name: 'Periwinkle',
+						value: 'periwinkle',
 					},
 					{
-						name: 'Yellow',
-						value: 'yellow',
+						name: 'Sky',
+						value: 'sky',
+					},
+					{
+						name: 'Tangerine',
+						value: 'tangerine',
 					},
 				],
 				default: 'cyan',
