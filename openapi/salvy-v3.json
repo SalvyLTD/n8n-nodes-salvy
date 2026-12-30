@@ -2096,11 +2096,13 @@
                     "type": "string",
                     "enum": [
                       "cyan",
-                      "red",
-                      "purple",
-                      "lime",
-                      "yellow",
-                      "pink"
+                      "coral",
+                      "periwinkle",
+                      "olive",
+                      "tangerine",
+                      "orchid",
+                      "sky",
+                      "jade"
                     ]
                   }
                 },
@@ -2143,11 +2145,13 @@
                           "type": "string",
                           "enum": [
                             "cyan",
-                            "red",
-                            "purple",
-                            "lime",
-                            "yellow",
-                            "pink"
+                            "coral",
+                            "periwinkle",
+                            "olive",
+                            "tangerine",
+                            "orchid",
+                            "sky",
+                            "jade"
                           ]
                         },
                         {
@@ -2197,11 +2201,13 @@
                           "type": "string",
                           "enum": [
                             "cyan",
-                            "red",
-                            "purple",
-                            "lime",
-                            "yellow",
-                            "pink"
+                            "coral",
+                            "periwinkle",
+                            "olive",
+                            "tangerine",
+                            "orchid",
+                            "sky",
+                            "jade"
                           ]
                         },
                         {
@@ -2517,11 +2523,13 @@
                                 "type": "string",
                                 "enum": [
                                   "cyan",
-                                  "red",
-                                  "purple",
-                                  "lime",
-                                  "yellow",
-                                  "pink"
+                                  "coral",
+                                  "periwinkle",
+                                  "olive",
+                                  "tangerine",
+                                  "orchid",
+                                  "sky",
+                                  "jade"
                                 ]
                               },
                               {
@@ -3111,11 +3119,13 @@
                           "type": "string",
                           "enum": [
                             "cyan",
-                            "red",
-                            "purple",
-                            "lime",
-                            "yellow",
-                            "pink"
+                            "coral",
+                            "periwinkle",
+                            "olive",
+                            "tangerine",
+                            "orchid",
+                            "sky",
+                            "jade"
                           ]
                         },
                         {
@@ -3387,11 +3397,13 @@
                     "type": "string",
                     "enum": [
                       "cyan",
-                      "red",
-                      "purple",
-                      "lime",
-                      "yellow",
-                      "pink"
+                      "coral",
+                      "periwinkle",
+                      "olive",
+                      "tangerine",
+                      "orchid",
+                      "sky",
+                      "jade"
                     ]
                   }
                 },
@@ -3432,11 +3444,13 @@
                           "type": "string",
                           "enum": [
                             "cyan",
-                            "red",
-                            "purple",
-                            "lime",
-                            "yellow",
-                            "pink"
+                            "coral",
+                            "periwinkle",
+                            "olive",
+                            "tangerine",
+                            "orchid",
+                            "sky",
+                            "jade"
                           ]
                         },
                         {
